@@ -52,26 +52,26 @@ def option():
         print("*-------------------------------------*\n")
         option()
 
-# def run():
-    # print("------------running Status------------*")
-    # print(f"Running Status : {data["data"]["status"]}")
-    # print(f"{data["data"]}")
-    # print("*-------------------------------------*\n")
-    # option()
+def run():
+    print("------------running Status------------*")
+    print(f"Running Status : {data["data"]["status"]}")
+    print(f"{data["data"]}")
+    print("*-------------------------------------*\n")
+    option()
     
-# def ori():
-    # print("*-----------Origin Station------------*")
-    # print(f"Station Name : {data["data"]["origin"]["name"]}")
-    # print(f"Station Code : {data["data"]["origin"]["code"]}")
-    # print("*-------------------------------------*\n")
-    # option()
+def ori():
+    print("*-----------Origin Station------------*")
+    print(f"Station Name : {data["data"]["origin"]["name"]}")
+    print(f"Station Code : {data["data"]["origin"]["code"]}")
+    print("*-------------------------------------*\n")
+    option()
 
-# def des():
-    # print("*--------Destination Station----------*")
-    # print(f"Station Name : {data["data"]["destination"]["name"]}")
-    # print(f"Station Code : {data["data"]["destination"]["code"]}")
-    # print("*-------------------------------------*\n")
-    # option()    
+def des():
+    print("*--------Destination Station----------*")
+    print(f"Station Name : {data["data"]["destination"]["name"]}")
+    print(f"Station Code : {data["data"]["destination"]["code"]}")
+    print("*-------------------------------------*\n")
+    option()    
 
 fun()
 
