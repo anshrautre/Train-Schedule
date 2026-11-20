@@ -14,7 +14,7 @@ def fun():
             headers={"x-api-key": "rwe1_eyJzdWIiOiI2YWZlZmQ3YWE0YmU4MDM2NjU4YzZlZDkiLCJwbGFuIjoiZnJlZSIsImlhdCI6MTc5NTA5NjE5MSwiZXhwIjoxODI2NjMyMTkxfQ.X1_lxQwjtakIPYHWyl55pQ5ZzieogA43TWh4dGyVRDc", "accept": "application/json"},
         )
         data=data.json()
-        # det()
+        det()
 
 # def det():
     # global data
