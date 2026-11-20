@@ -25,32 +25,32 @@ def det():
     print("*--------------------------------*\n")
     option()
 
-# def option():
-    # global data
-    # print("*--------------------------------*")
-    # print("|Enter 0 to Change Train Number  |")
-    # print("|Enter 1 to Running Status       |")
-    # print("|Enter 2 to Check Origin         |")
-    # print("|Enter 3 to Check Destination    |")
-    # print("|Enter 4 to Check Train Deatils  |")
-    # print("*--------------------------------*")
-    # a=input("Please Enter OptionS 0 - 3  : ")
-    # print("*-------------------------------------*\n")
-    # if a=="0":
-        # fun()
-    # if a=="1":
-        # run()
-    # if a=="2":
-        # ori()
-    # if a=="3":
-        # des()
-    # if a=="4":
-        # det()
-    # else:
-        # print("*-------------------------------------*")
-        # print("Please only enter Options numbers     !")
-        # print("*-------------------------------------*\n")
-        # option()
+def option():
+    global data
+    print("*--------------------------------*")
+    print("|Enter 0 to Change Train Number  |")
+    print("|Enter 1 to Running Status       |")
+    print("|Enter 2 to Check Origin         |")
+    print("|Enter 3 to Check Destination    |")
+    print("|Enter 4 to Check Train Deatils  |")
+    print("*--------------------------------*")
+    a=input("Please Enter OptionS 0 - 3  : ")
+    print("*-------------------------------------*\n")
+    if a=="0":
+        fun()
+    if a=="1":
+        run()
+    if a=="2":
+        ori()
+    if a=="3":
+        des()
+    if a=="4":
+        det()
+    else:
+        print("*-------------------------------------*")
+        print("Please only enter Options numbers     !")
+        print("*-------------------------------------*\n")
+        option()
 
 # def run():
     # print("------------running Status------------*")
