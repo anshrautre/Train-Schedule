@@ -16,14 +16,14 @@ def fun():
         data=data.json()
         det()
 
-# def det():
-    # global data
-    # print("*---------Train Details----------*")
-    # print(f"Train Name   : {data["data"]["trainName"]}")
-    # print(f"Train Number : {data["data"]["trainNumber"]}")
-    # print(f"Train Date   : {data["data"]["journeyDate"]}")
-    # print("*--------------------------------*\n")
-    # option()
+def det():
+    global data
+    print("*---------Train Details----------*")
+    print(f"Train Name   : {data["data"]["trainName"]}")
+    print(f"Train Number : {data["data"]["trainNumber"]}")
+    print(f"Train Date   : {data["data"]["journeyDate"]}")
+    print("*--------------------------------*\n")
+    option()
 
 # def option():
     # global data
