@@ -1,19 +1,19 @@
 import requests
-# def fun():
-    # global data
-    # print("*--------------------------------*")
-    # Tnum=input("Enter Train Number : ")
-    # print("*--------------------------------*\n")
-    # if len(Tnum)!=5:
-        # print("*--------------------------------*")
-        # print("Write correct train number!")
-        # fun()
-    # else:
-        # data = requests.get(
-            # f"https://railway-engine.apkscope.workers.dev/v1/train/{Tnum}/status",
-            # headers={"x-api-key": "rwe1_eyJzdWIiOiI2YWZlZmQ3YWE0YmU4MDM2NjU4YzZlZDkiLCJwbGFuIjoiZnJlZSIsImlhdCI6MTc5NTA5NjE5MSwiZXhwIjoxODI2NjMyMTkxfQ.X1_lxQwjtakIPYHWyl55pQ5ZzieogA43TWh4dGyVRDc", "accept": "application/json"},
-        # )
-        # data=data.json()
+def fun():
+    global data
+    print("*--------------------------------*")
+    Tnum=input("Enter Train Number : ")
+    print("*--------------------------------*\n")
+    if len(Tnum)!=5:
+        print("*--------------------------------*")
+        print("Write correct train number!")
+        fun()
+    else:
+        data = requests.get(
+            f"https://railway-engine.apkscope.workers.dev/v1/train/{Tnum}/status",
+            headers={"x-api-key": "rwe1_eyJzdWIiOiI2YWZlZmQ3YWE0YmU4MDM2NjU4YzZlZDkiLCJwbGFuIjoiZnJlZSIsImlhdCI6MTc5NTA5NjE5MSwiZXhwIjoxODI2NjMyMTkxfQ.X1_lxQwjtakIPYHWyl55pQ5ZzieogA43TWh4dGyVRDc", "accept": "application/json"},
+        )
+        data=data.json()
         # det()
 
 # def det():
