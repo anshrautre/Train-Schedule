@@ -25,9 +25,12 @@ def fun():
 def det():
     global data
     print("*---------Train Details----------*")
-    print(f"Train Name   : {data["data"]["trainName"]}")
-    print(f"Train Number : {data["data"]["trainNumber"]}")
-    print(f"Train Date   : {data["data"]["journeyDate"]}")
+    print(f"Train Name      : {data["data"]["trainName"]}")
+    print(f"Train Number    : {data["data"]["trainNumber"]}")
+    print(f"Train Date      : {data["data"]["journeyDate"]}")
+    print(f"Total Stops     : {data["data"]["routeProgress"]["totalStops"]}")
+    print(f"Remaining Stops : {data["data"]["routeProgress"]["remainingStops"]}/{data["data"]["routeProgress"]["totalStops"]}")
+    print(f"Completed Stops : {data["data"]["routeProgress"]["completedStops"]}/{data["data"]["routeProgress"]["totalStops"]}")
     print("*--------------------------------*\n")
     option()
 
@@ -60,9 +63,13 @@ def option():
 
 def run():
     print("------------Running Status------------*")
-    print(f"Running Status : {data["data"]["status"]}")
-    print(f"Current Station Name : {data["data"]["currentStation"]["name"]}")
-    print(f"Current Station code : {data["data"]["currentStation"]["code"]}")
+    print(f"Running  Status       : {data["data"]["status"]}")
+    print(f"Current  Station Name : {data["data"]["currentStation"]["name"]}")
+    print(f"Current  Station Code : {data["data"]["currentStation"]["code"]}")
+    print(f"Previous Station Name : {data["data"]["previousStation"]["name"]}")
+    print(f"Previous Station Code : {data["data"]["previousStation"]["code"]}")
+    print(f"Next Station Name     : {data["data"]["nextStation"]["name"]}")
+    print(f"Next Station Code     : {data["data"]["nextStation"]["code"]}")
     print("*-------------------------------------*\n")
     option()
     
@@ -70,6 +77,7 @@ def ori():
     print("*-----------Origin Station------------*")
     print(f"Station Name : {data["data"]["origin"]["name"]}")
     print(f"Station Code : {data["data"]["origin"]["code"]}")
+    print(data)
     print("*-------------------------------------*\n")
     option()
 
